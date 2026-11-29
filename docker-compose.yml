@@ -1,6 +1,6 @@
 services:
   db:
-    mag: mariadb:10.11
+    mage: mariadb:10.11
     restart: unless-stopped
     environment:
       MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
